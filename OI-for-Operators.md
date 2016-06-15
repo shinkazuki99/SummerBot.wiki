@@ -33,7 +33,7 @@ Controls the shooter, used by the Gunner.
 
 | Control input | Robot output |
 | ------------- | ------------ |
-|        A      |  __Emergency Stop__ Stops the Flywheels immediately |
+|        A      |  Stops the Flywheels  |
 |        X      | Sets the Flywheel to Intake mode |
 |        B      | Sets the Flywheel to Shooting mode |
 |        Y      | Sets the Manipulator to on/off     |
