@@ -1,6 +1,4 @@
-Welcome to the SummerBot wiki!
-Information regarding robot, including controls.
-****
+
 #Controllers
 
 ## Drive Controller
