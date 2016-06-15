@@ -56,8 +56,8 @@ The Controller vibrates while the Piston is Extended.
 
 | D - PAD angle | Robot Setpoint | 
 | ------------- | -------------- |
-|   UP Degrees   | Sets Winch to 30 degrees |
-|  Right Degrees | Sets Winch to 0 degrees |
-|  Down Degrees  | Sets Winch to -15 degrees |
-|  Left Degrees  | Sets Winch to  47 degrees |
+|   UP    | Sets Winch to 30 degrees |
+|  Right  | Sets Winch to 0 degrees |
+|  Down   | Sets Winch to -15 degrees |
+|  Left   | Sets Winch to  47 degrees |
 
