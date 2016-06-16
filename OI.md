@@ -4,6 +4,8 @@ The OI class controls operator inputs by using two controllers.
 It uses Objects to represent each Controller, and Objects for each individual button.
 The analog sticks are accessed by getting the axis tied to the analog stick.
 
+[OI.java](../blob/master/OI.java)
+
 ## Joysticks
 
  ```java
