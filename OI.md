@@ -25,5 +25,9 @@ The Joystick button object can check if a button is pressed. The port selects a 
 ### Methods associated with Joysticks
 
  ```java
- drive.
+ drive.getRawAxis(0);
+ drive.setRumble(RumbleType.kLeftRumble,1);
  ```
+
+* The getRawAxis() method gets the analog stick position, it can also be used for the triggers. The port selects the axis. The OI class has 6 constants for each of the axis. 
+* The setRumble() method uses the Rumble type class to use the rumblers in the controllers, either the left or the right. The second parameter ranges from 0 to 1, which controls the intensity.
