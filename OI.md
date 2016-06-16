@@ -4,7 +4,7 @@ The OI class controls operator inputs by using two controllers.
 It uses Objects to represent each Controller, and Objects for each individual button.
 The analog sticks are accessed by getting the axis tied to the analog stick.
 
-[Link to Code page] (../blob/master/src/org/usfirst/frc/team6171/robot/OI.java)
+[Link to OI Code page] (../blob/master/src/org/usfirst/frc/team6171/robot/OI.java)
 
 ## Joysticks
 
@@ -23,3 +23,7 @@ A.get();
 The Joystick button object can check if a button is pressed. The port selects a button from a controller.
 
 ### Methods associated with Joysticks
+
+ ```java
+ drive.
+ ```
